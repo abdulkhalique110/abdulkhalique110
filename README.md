@@ -15,6 +15,4 @@
 ![Linux](https://img.shields.io/badge/linux-3670A0?style=flat&logo=linux&logoColor=ffdd54)
 
 ## GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=abdulkhalique110&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
-![](https://streak-stats.demolab.com/?user=abdulkhalique110&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=abdulkhalique110&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
